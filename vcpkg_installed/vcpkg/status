@@ -1,0 +1,42 @@
+Package: vcpkg-cmake-config
+Version: 2024-05-23
+Architecture: x64-windows
+Multi-Arch: same
+Abi: a1a51ad63cda106d825e2ecb9dd936222d4528e3f3241c042973cac745e26a9b
+Status: install ok installed
+
+Package: vcpkg-cmake
+Version: 2024-04-23
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 0adccae88bfa37f31f37a1f3f6891ea9945961bd6d4562f248bccd8bba8ab5f2
+Status: install ok installed
+
+Package: libyaml
+Version: 0.2.5
+Port-Version: 5
+Depends: vcpkg-cmake:x64-windows, vcpkg-cmake-config:x64-windows
+Architecture: x64-windows-static
+Multi-Arch: same
+Abi: ac115c8ac0839cf0b9d2fd857f7ae9549a46d5ee8952c880dd57188b8002c5f6
+Description: A C library for parsing and emitting YAML.
+Status: install ok installed
+
+Package: vcpkg-cmake-get-vars
+Version: 2024-09-22
+Depends: vcpkg-cmake
+Architecture: x64-windows
+Multi-Arch: same
+Abi: acfd1b991440c2255d54c6c25b9fa9bcf47389cfc7bf1827eca0b2817e5840a3
+Status: install ok installed
+
+Package: openssl
+Version: 3.3.2
+Port-Version: 1
+Depends: vcpkg-cmake:x64-windows, vcpkg-cmake-config:x64-windows, vcpkg-cmake-get-vars:x64-windows
+Architecture: x64-windows-static
+Multi-Arch: same
+Abi: eb827848aa8bf4eba4cd8b7a0d805373143df596c75c5dee85207bcd38af9969
+Description: OpenSSL is an open source project that provides a robust, commercial-grade, and full-featured toolkit for the Transport Layer Security (TLS) and Secure Sockets Layer (SSL) protocols. It is also a general-purpose cryptography library.
+Status: install ok installed
+

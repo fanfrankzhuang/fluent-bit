@@ -1,0 +1,15 @@
+{
+    "name": "fluent-bit",
+    "version": "3.2.0",
+    "dependencies": [
+        {
+            "name": "openssl",
+            "default-features": false
+        },
+        {
+            "name": "libyaml",
+            "default-features": false
+        }
+    ],
+    "builtin-baseline": "9f5925e81bbcd9c8c34cc7a8bd25e3c557b582b2"
+}
